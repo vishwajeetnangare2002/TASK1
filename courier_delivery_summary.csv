@@ -1,3 +1,4 @@
 courier,eligible_orders,on_time_orders,on_time_rate
-Bluedart,2,2,1.0
-FastBee,1,0,0.0
+bluedart,1,1,100.0
+fastbee,1,1,100.0
+shipquick,2,1,50.0
